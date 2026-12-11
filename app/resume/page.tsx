@@ -10,8 +10,20 @@ export default function Resume() {
                 <div className="flex flex-col items-start mt-4">
                     <h2 className="text-2xl font-semibold mb-2">Experience</h2>
                     <div className="flex-1 text p-3 dark:bg-red-900 rounded-t-md dark:border-black">
+                        <h2 className="flex-1 justify-start text-2xl font-semibold">Lead. Technical Support Engineer</h2>
+                        <p className="text-md text-zinc-600 dark:text-zinc-400">Dynatrace | July 2026 - current</p>
+                        <ul className="list-disc list-inside mt-2 space-y-1 bg-silver-100 dark:bg-zinc-800 rounded-md p-4">
+                            <li className="text-md text-zinc-600 dark:text-white">Functioned as Subject Matter Expert (SME) in Real User Monitoring (RUM), resolving complex performance bottlenecks for enterprise-level clients to improve service reliability.</li>
+                            <li className="text-md text-zinc-600 dark:text-white">Led high-priority emergency calls and meetings, providing rapid technical leadership and resolution strategies during critical service disruptions.</li>
+                            <li className="text-md text-zinc-600 dark:text-white">Collaborated with the Security Team as a technical reviewer, performing QA for new security tools to ensure reliability and operational readiness.</li>
+                            <li className="text-md text-zinc-600 dark:text-white">Integrated Generative AI (Copilot/Gemini) into daily business tasks, automating workflows to streamline operations and minimize manual workload.</li>
+                            <li className="text-md text-zinc-600 dark:text-white">Orchestrated weekly team meetings to align technical strategies and share knowledge, enhancing collaboration within support team.</li>
+                            <li className="text-md text-zinc-600 dark:text-white">Authored authoritative public troubleshooting articles, empowering the global customer base to self-resolve complex technical challenges.</li>
+                        </ul>
+                    </div>
+                    <div className="flex-1 text p-3 dark:bg-red-900 rounded-t-md dark:border-black">
                         <h2 className="flex-1 justify-start text-2xl font-semibold">Sr. Technical Support Engineer</h2>
-                        <p className="text-md text-zinc-600 dark:text-zinc-400">Dynatrace | Jan 2024 - Current</p>
+                        <p className="text-md text-zinc-600 dark:text-zinc-400">Dynatrace | Jan 2024 - July 2026</p>
                         <ul className="list-disc list-inside mt-2 space-y-1 bg-silver-100 dark:bg-zinc-800 rounded-md p-4">
                             <li className="text-md text-zinc-600 dark:text-white">Functioned as Subject Matter Expert (SME) in Real User Monitoring (RUM), resolving complex performance bottlenecks for enterprise-level clients to improve service reliability.</li>
                             <li className="text-md text-zinc-600 dark:text-white">Led high-priority emergency calls and meetings, providing rapid technical leadership and resolution strategies during critical service disruptions.</li>
@@ -44,7 +56,7 @@ export default function Resume() {
                     </div>
                 <div className="flex-1 text p-3 dark:bg-red-900 rounded-md">
                         <h2 className="flex-1 justify-start text-2xl font-semibold mb-2">MBA | Cybersecurity</h2>
-                        <p className="text-md text-zinc-600 dark:text-zinc-400">Central Michigan University | Jan 2027 - </p>
+                        <p className="text-md text-zinc-600 dark:text-zinc-400">Central Michigan University | Nov 2026 - </p>
                         <ul className="list-disc list-inside mt-2 space-y-1 bg-silver-100 dark:bg-zinc-800 rounded-md p-4">
                             <li className="text-md text-zinc-600 dark:text-white"></li>                        </ul>
                     </div>
